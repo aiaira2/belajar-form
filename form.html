@@ -1,64 +1,99 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Belajar Buat Formulir Pendaftaran</title>
+    <title>Formulir Pendaftaran</title>
 </head>
 <body>
+
     <h1>Formulir Pendaftaran</h1>
-    
+
     <form action="">
         <table>
+
             <tr>
-                <td width="2"><label for="nisn">Nisn</label></td>
+                <td><label for="nisn">NISN</label></td>
                 <td>:</td>
-                <td><input type="text" name="nisn" placeholder="Masukan NISN"></td>
+                <td>
+                    <input type="text" name="nisn" id="nisn" placeholder="Masukkan NISN">
+                </td>
             </tr>
+
             <tr>
                 <td><label for="nama">Nama</label></td>
                 <td>:</td>
-                <td><input type="text" name="nama" placeholder="Masukan Nama"></td>
+                <td>
+                    <input type="text" name="nama" id="nama" placeholder="Masukkan Nama">
+                </td>
             </tr>
+
             <tr>
-                <td> <label for="email">Email</label></td>
+                <td><label for="email">Email</label></td>
                 <td>:</td>
-                <td><input type="text" name="email" placeholder="Masukan Email"></td>
+                <td>
+                    <input type="email" name="email" id="email" placeholder="Masukkan Email">
+                </td>
             </tr>
+
             <tr>
                 <td><label for="password">Password</label></td>
                 <td>:</td>
-                <td><input type="text" name="password" placeholder="Masukan Password"></td>
+                <td>
+                    <input type="password" name="password" id="password" placeholder="Masukkan Password">
+                </td>
             </tr>
+
             <tr>
-                <td> <label for="email">Telepon</label></td>
+                <td><label for="telepon">Telepon</label></td>
                 <td>:</td>
-                <td><input type="text" name="password" placeholder="Masukan Telepon"></td>
+                <td>
+                    <input type="text" name="telepon" id="telepon" placeholder="Masukkan Telepon">
+                </td>
             </tr>
+
             <tr>
-                <td><label for="email">Alamat</label></td>
+                <td><label for="alamat">Alamat</label></td>
                 <td>:</td>
-                <td><textarea name="Alamat" id="" rows="10"></textarea></td>
+                <td>
+                    <textarea name="alamat" id="alamat" rows="5"></textarea>
+                </td>
             </tr>
+
             <tr>
                 <td><label for="file">Upload File</label></td>
                 <td>:</td>
-                <td><input type="file" name="file" id="" ></td>
+                <td>
+                    <input type="file" name="file" id="file">
+                </td>
             </tr>
+
             <tr>
-                <td><label for="jenis">Jenis Kelamin</label></td>
-                <td><input type="radio" name="jenis" id="">Laki-laki</td>
-                <td><label for="laki-laki">Laki-laki</label></td>
-                <td><input type="radio" name="Jenis" id="Perempuan"></td>
-                <td><label for="Perempuan">Perempuan</label></td>
+                <td>Jenis Kelamin</td>
+                <td>:</td>
+                <td>
+                    <input type="radio" name="jenis_kelamin" id="laki" value="Laki-laki">
+                    <label for="laki">Laki-laki</label>
+
+                    <input type="radio" name="jenis_kelamin" id="perempuan" value="Perempuan">
+                    <label for="perempuan">Perempuan</label>
+                </td>
             </tr>
+
             <tr>
-                <td><label for="jenis">Jenis Kelamin</label></td>
-                <td><select name="jenis" id="">
-                    <option value="">Laki-laki</option>
-                    <option value="">Perempuan</option>
-                </select></td>
+                <td><label for="agama">Agama</label></td>
+                <td>:</td>
+                <td>
+                    <select name="agama" id="agama">
+                        <option value="">~ Pilih Agama ~</option>
+                        <option value="Islam">Islam</option>
+                        <option value="Kristen">Kristen</option>
+                        <option value="Hindu">Hindu</option>
+                        <option value="Budha">Budha</option>
+                    </select>
+                </td>
             </tr>
+
         </table>
     </form>
 </body>
